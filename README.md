@@ -11,7 +11,7 @@ Ruta: **Blue Team → Red Team → Purple Team**.
 ## 📚 Índice
 | # | Módulo | Estado |
 |---|--------|--------|
-| 0 | Cómo funciona un computador | 🟡 En curso |
+| 0 | [Cómo funciona un computador](modulo-00-computador/README.md) | 🟡 En curso |
 | 1 | Redes | ⚪ Pendiente |
 | 2 | Linux para defensores | ⚪ Pendiente |
 | 3 | Windows para defensores | ⚪ Pendiente |
