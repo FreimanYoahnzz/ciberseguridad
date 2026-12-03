@@ -22,7 +22,7 @@
     (más rápido, menos espacio)  →  (más lento, más espacio)
 
 > 🔵 Blue team: lo que está a la izquierda es lo que desaparece primero. Por eso, en un incidente,
-> la RAM se captura ANTES de apagar el equipo. Lo veremos en la hoja de Memoria.
+> la RAM se captura ANTES de apagar el equipo.
 
 ## Unidades
 | Unidad | Equivale a |
